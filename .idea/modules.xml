@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/IO-Text-file.iml" filepath="$PROJECT_DIR$/IO-Text-file.iml" />
+      <module fileurl="file://$PROJECT_DIR$/copy-file-text/copy-file-text.iml" filepath="$PROJECT_DIR$/copy-file-text/copy-file-text.iml" />
+      <module fileurl="file://$PROJECT_DIR$/maximum-value/maximum-value.iml" filepath="$PROJECT_DIR$/maximum-value/maximum-value.iml" />
+      <module fileurl="file://$PROJECT_DIR$/readfile.csv/readfile.csv.iml" filepath="$PROJECT_DIR$/readfile.csv/readfile.csv.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tong-so-file-text/tong-so-file-text.iml" filepath="$PROJECT_DIR$/tong-so-file-text/tong-so-file-text.iml" />
+    </modules>
+  </component>
+</project>
